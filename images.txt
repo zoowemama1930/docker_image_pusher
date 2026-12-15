@@ -1,1 +1,1 @@
-dhi.io/git:2.54-alpine-fips
+alpine/git:latest
