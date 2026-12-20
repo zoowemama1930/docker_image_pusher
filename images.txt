@@ -1,1 +1,1 @@
-apache/skywalking-ui:10.4.0
+apache/skywalking-banyandb:0.10.3
