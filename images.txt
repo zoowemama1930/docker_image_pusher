@@ -1,1 +1,1 @@
-jenkins/jenkins:2.580.3-jdk21
+jenkins/inbound-agent:jdk21
