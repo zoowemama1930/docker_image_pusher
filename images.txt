@@ -1,1 +1,1 @@
-alpine/git:latest
+jenkins/jenkins:2.580.3-jdk21
