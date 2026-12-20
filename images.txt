@@ -1,1 +1,1 @@
-jenkins/inbound-agent:jdk21
+apache/skywalking-oap-server:10.4.0
